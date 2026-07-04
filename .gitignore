@@ -1,3 +1,27 @@
-# Xcode user data
-*.xcuserstate
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+
+# User-specific settings
 xcuserdata/
+*.xcuserstate
+
+# Swift Package Manager
+.build/
+
+# CocoaPods
+Pods/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+
+# Archives
+*.xcarchive
+
+# Environment files
+.env
