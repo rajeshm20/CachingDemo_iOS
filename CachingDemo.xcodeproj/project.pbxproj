@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		61D490F92FF98A880029AB78 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 61D490F72FF98A880029AB78 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		61D490AB2FF8F3510029AB78 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		61D4909D2FF8F34F0029AB78 /* CachingDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CachingDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		61D490AA2FF8F3510029AB78 /* CachingDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CachingDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		61D490B42FF8F3510029AB78 /* CachingDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CachingDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		61D490F72FF98A880029AB78 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +80,7 @@
 		61D490942FF8F34F0029AB78 = {
 			isa = PBXGroup;
 			children = (
+				61D490F72FF98A880029AB78 /* README.md */,
 				61D4909F2FF8F34F0029AB78 /* CachingDemo */,
 				61D490AD2FF8F3510029AB78 /* CachingDemoTests */,
 				61D490B72FF8F3510029AB78 /* CachingDemoUITests */,
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				61D490F92FF98A880029AB78 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
