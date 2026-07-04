@@ -2,8 +2,6 @@
 //  CachingDemoApp.swift
 //  CachingDemo
 //
-//  Created by Rajesh Mani on 04/07/26.
-//
 
 import SwiftUI
 
@@ -11,7 +9,7 @@ import SwiftUI
 struct CachingDemoApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootTabView()
         }
     }
 }
